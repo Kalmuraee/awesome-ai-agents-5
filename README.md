@@ -17,6 +17,7 @@ A curated collection of open-source AI agents built with LangGraph v1 for learni
 ### Prerequisites
 
 - Python 3.13+
+- **[OpenMagic](https://github.com/Kalmuraee/OpenMagic)** - AI-powered coding toolbar for any web app. Captures element context, previews diffs, and applies approved changes through a reverse proxy.
 - API key from your chosen LLM provider (Anthropic, OpenAI, Google, etc.)
 - Additional API keys depending on which agents you want to use:
   - **Search Agent**: [Tavily API key](https://tavily.com)
